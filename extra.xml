@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Extra -->
+  <remote  name="extra"
+           fetch="https://github.com/penguin-redwood"
+           revision="celerity" />
+
+  <!-- lahaina platform -->
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="penguin-redwood/hardware_qcom_audio" remote="extra" revision="celerity" />
+  <project path="hardware/qcom/display" name="penguin-redwood/hardware_qcom_display" remote="extra" revision="celerity" />
+  <project path="hardware/qcom/gps" name="penguin-redwood/hardware_qcom_gps" remote="extra" revision="celerity" />
+  <project path="hardware/qcom/media" name="penguin-redwood/hardware_qcom_media" remote="extra" revision="celerity" />
+
+  <!-- Hardware platform -->
+  <project path="packages/apps/ParanoidSense" name="penguin-redwood/packages_apps_ParanoidSense" remote="extra" revision="celerity" />
+  <project path="hardware/xiaomi" name="penguin-redwood/hardware_xiaomi" remote="extra" revision="celerity" />
+  <project path="hardware/google/pixel" name="penguin-redwood/hardware_google_pixel" remote="extra" revision="celerity" />
+</manifest>
